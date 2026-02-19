@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferecovh Media</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Video -->
+  <div class="bg">
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="bg.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <a class="logo-badge" href="index.html" data-transition aria-label="Home">
+      <img class="logo-img" src="logo.png" alt="Ferecovh Media Logo">
+      <span class="logo-text">Ferecovh Media</span>
+    </a>
+
+    <div class="header-right">
+      <a class="nav-link" href="order.html" data-transition
+         data-az="Sifariş" data-en="Order" data-ru="Заказ">Sifariş</a>
+
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn" type="button" data-lang="az">AZ</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+        <button class="lang-btn" type="button" data-lang="ru">RU</button>
+      </div>
+
+      <div class="social-icons">
+        <a class="glass-icon" href="https://www.instagram.com/ferecovhmedia" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zm10.25 1.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+          </svg>
+        </a>
+
+        <a class="glass-icon" href="https://www.tiktok.com/@ferecovh155" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16.5 3c.6 2.7 2.4 4.6 5 5v4c-2 0-3.8-.6-5-1.6V16c0 3.3-2.7 6-6 6s-6-2.7-6-6 2.7-6 6-6c.4 0 .7 0 1 .1v4.2c-.3-.2-.6-.3-1-.3-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2V3h4z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 data-az="Cinematic Videography" data-en="Cinematic Videography" data-ru="Кинематографичная видеосъёмка">
+          Cinematic Videography
+        </h1>
+
+        <p data-az="Toy • Klip • Reklam • Kontent"
+           data-en="Weddings • Clips • Ads • Content"
+           data-ru="Свадьбы • Клипы • Реклама • Контент">
+          Toy • Klip • Reklam • Kontent
+        </p>
+
+        <!-- PROMO -->
+        <div class="card promo-card">
+          <div class="card-title"
+               data-az="Promo kodu daxil edin"
+               data-en="Enter promo code"
+               data-ru="Введите промокод">
+            Promo kodu daxil edin
+          </div>
+
+          <div class="promo-row">
+            <input id="promoInput" class="promo-input" type="text" autocomplete="off"
+                   placeholder="Promo kod"
+                   data-az-placeholder="Promo kod"
+                   data-en-placeholder="Promo code"
+                   data-ru-placeholder="Промокод" />
+
+            <button id="promoBtn" class="btn btn-solid"
+                    data-az="Yoxla" data-en="Check" data-ru="Проверить">
+              Yoxla
+            </button>
+          </div>
+
+          <div id="promoResult" class="promo-result" aria-live="polite"></div>
+
+          <div class="promo-note"
+               data-az="Düzgün kod yazılanda çıxan nəticənin screenshot-ını çəkib WhatsApp-da göndərin — 20% endirim tətbiq ediləcək."
+               data-en="After success, take a screenshot and send it on WhatsApp — 20% discount will be applied."
+               data-ru="После успеха сделайте скриншот и отправьте в WhatsApp — будет скидка 20%.">
+            Düzgün kod yazılanda çıxan nəticənin screenshot-ını çəkib WhatsApp-da göndərin — 20% endirim tətbiq ediləcək.
+          </div>
+
+          <a class="btn btn-ghost"
+             href="https://wa.me/994998155105?text=Salam%2C%20promo%20kod%20ucun%20screenshot%20gonderirem."
+             target="_blank" rel="noopener"
+             data-az="WhatsApp-a keç"
+             data-en="Open WhatsApp"
+             data-ru="Открыть WhatsApp">
+            WhatsApp-a keç
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+      <div class="grid"></div>
+
+      <h2 class="section-title"
+          data-az="Qiymət Paketləri"
+          data-en="Pricing Packages"
+          data-ru="Пакеты и цены">
+        Qiymət Paketləri
+      </h2>
+
+      <div class="packages">
+        <div class="package">
+          <div class="package-head">
+            <h3 data-az="Standart" data-en="Standard" data-ru="Стандарт">Standart</h3>
+            <div class="price">50 AZN</div>
+          </div>
+          <ul>
+            <li data-az="1 dəqiqəlik cinematic video" data-en="1 minute cinematic video" data-ru="Cinematic видео 1 минута">1 dəqiqəlik cinematic video</li>
+            <li data-az="iPhone çəkilişi" data-en="iPhone shooting" data-ru="Съёмка на iPhone">iPhone çəkilişi</li>
+            <li data-az="Color grading" data-en="Color grading" data-ru="Цветокоррекция">Color grading</li>
+          </ul>
+        </div>
+
+        <div class="package premium">
+          <div class="package-head">
+            <h3 data-az="Premium" data-en="Premium" data-ru="Премиум">Premium</h3>
+            <div class="price">130 AZN</div>
+          </div>
+          <ul>
+            <li data-az="2 dəqiqəlik cinematic video" data-en="2 minute cinematic video" data-ru="Cinematic видео 2 минуты">2 dəqiqəlik cinematic video</li>
+            <li data-az="Professional kamera" data-en="Professional camera" data-ru="Профессиональная камера">Professional kamera</li>
+            <li data-az="Genişləndirilmiş color" data-en="Advanced color" data-ru="Расширенная цветокоррекция">Genişləndirilmiş color</li>
+          </ul>
+        </div>
+
+        <div class="package vip">
+          <div class="package-head">
+            <h3 data-az="VIP" data-en="VIP" data-ru="VIP">VIP</h3>
+            <div class="price">200 AZN</div>
+          </div>
+          <ul>
+            <li data-az="Lüks cinematic video" data-en="Luxury cinematic" data-ru="Люксовое cinematic видео">Lüks cinematic video</li>
+            <li data-az="Creative directing" data-en="Creative directing" data-ru="Креативная режиссура">Creative directing</li>
+            <li data-az="Reels versiyası" data-en="Reels version" data-ru="Версия для Reels">Reels versiyası</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="order-cta">
+        <a class="btn btn-solid order-big" href="order.html" data-transition
+           data-az="Sifariş et" data-en="Order now" data-ru="Оформить заказ">Sifariş et</a>
+
+        <div class="order-small"
+             data-az="Düyməni basın və sifarişi WhatsApp ilə göndərin."
+             data-en="Click and send your order via WhatsApp."
+             data-ru="Нажмите и отправьте заказ через WhatsApp.">
+          Düyməni basın və sifarişi WhatsApp ilə göndərin.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/994998155105" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
